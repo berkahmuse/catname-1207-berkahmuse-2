@@ -2,7 +2,8 @@
 
 The story is one locked bathroom door on the first night home,
 so the line keeps the name first and the mishap second, with the
-unscrewed door as the picture that stays with the reader.
+unscrewed door as the picture that stays with the reader. Revised
+after a first run: the wording stays short enough to land at once.
 """
 
 from pathlib import Path
